@@ -1,0 +1,36 @@
+2026-01-05 00:07:34 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-01-05 00:07:34 [main] INFO  c.p.u.UserControllerTest - Starting UserControllerTest using Java 17.0.2 with PID 16176 (started by abhip in D:\FreeLancing\usermanagement\usermanagement)
+2026-01-05 00:07:34 [main] INFO  c.p.u.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 00:07:41 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-01-05 00:07:41 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-01-05 00:07:41 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 4 ms
+2026-01-05 00:07:41 [main] INFO  c.p.u.UserControllerTest - Started UserControllerTest in 8.011 seconds (process running for 11.29)
+2026-01-05 00:22:53 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-01-05 00:22:53 [main] INFO  c.p.u.UserControllerTest - Starting UserControllerTest using Java 17.0.2 with PID 10396 (started by abhip in D:\FreeLancing\usermanagement\usermanagement)
+2026-01-05 00:22:53 [main] INFO  c.p.u.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 00:22:59 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-01-05 00:22:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-01-05 00:22:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-01-05 00:23:00 [main] INFO  c.p.u.UserControllerTest - Started UserControllerTest in 7.562 seconds (process running for 10.817)
+2026-01-05 00:23:00 [main] WARN  c.p.u.handler.GlobalExceptionHandler - User not found: User not found
+2026-01-05 00:23:00 [main] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'DELETE' is not supported]
+2026-01-05 00:23:01 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.priyanka.usermanagement.UsermanagementApplicationTests]: UsermanagementApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-01-05 00:23:01 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.priyanka.usermanagement.UsermanagementApplication for test class com.priyanka.usermanagement.UsermanagementApplicationTests
+2026-01-05 00:23:01 [main] INFO  c.p.u.UsermanagementApplicationTests - Starting UsermanagementApplicationTests using Java 17.0.2 with PID 10396 (started by abhip in D:\FreeLancing\usermanagement\usermanagement)
+2026-01-05 00:23:01 [main] INFO  c.p.u.UsermanagementApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 00:23:03 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-05 00:23:03 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 168 ms. Found 1 JPA repository interface.
+2026-01-05 00:23:04 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-05 00:23:05 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-01-05 00:23:05 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-05 00:23:05 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-05 00:23:05 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-05 00:23:06 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a7c8cb7
+2026-01-05 00:23:06 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-05 00:23:09 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-05 00:23:09 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-05 00:23:11 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-05 00:23:11 [main] INFO  c.p.u.UsermanagementApplicationTests - Started UsermanagementApplicationTests in 10.706 seconds (process running for 22.622)
+2026-01-05 00:23:12 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-05 00:23:12 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-05 00:23:12 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
